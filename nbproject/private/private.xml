@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/Model.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/DbConnection.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/controller/FrontController.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/RegisterModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/MailSender.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/register.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/signedup.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/EmailVerifier.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/verified.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/LoginModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/login.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/buyer.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/Category.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/Subcategory.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/ProductCategoryModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/categories.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/Product.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/ProductUploadModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/productupload.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/ShowUploadFormModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/ProductLoadModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/productdisplay.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/SellerSignUpModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/SellerEmailVerifier.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/ProductUpdateModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/SellerSignInModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/sellersignup.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/sellersignin.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/seller.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/ProductDeleteModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/ProductEditFormModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/productedit.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/css/style.css</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/ProductImportModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/importresult.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/index.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/AddToCartModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/CartLoadModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/CartItem.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/RemoveFromCartModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/cart.jsp</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/AddToWishlistModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/WishlistLoadModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/WishlistItem.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/src/java/ecomm/models/RemoveFromWishlistModel.java</file>
+            <file>file:/home/mahtab/NetBeansProjects/NexoMart/web/wishlist.jsp</file>
+        </group>
+    </open-files>
+</project-private>
