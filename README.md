@@ -82,4 +82,4 @@ Browser → FrontController (Servlet) → Model (business logic) → DbConnectio
 
 ## Author
 
-Built by [Your Name] as a BTech final year project.
+Built by [Mahtab Alam] as a B.Tech final year project.
