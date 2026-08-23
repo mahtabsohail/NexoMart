@@ -69,9 +69,7 @@ Browser → FrontController (Servlet) → Model (business logic) → DbConnectio
 6. Add required libraries to the project: MySQL Connector/J, jBCrypt, Jakarta Mail, Gson, JSTL
 7. Deploy to GlassFish and run
 
-## Screenshots
 
-*(Add screenshots of your homepage, product listing, cart, and order history here)*
 
 ## Future Improvements
 
